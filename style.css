@@ -1,0 +1,159 @@
+/* General */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+/* Navigation */
+nav {
+  background-color: #1e1e2f;
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+nav .nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav .logo {
+  color: #fff;
+  margin: 0;
+}
+
+nav .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+nav .nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* Home Section */
+#home {
+  padding: 80px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  color: #fff;
+}
+
+.profile-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  margin-bottom: 20px;
+}
+
+#home h1 span {
+  color: #ffd700;
+}
+
+#home .btn {
+  text-decoration: none;
+  background-color: #ffd700;
+  color: #1e1e2f;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#home .btn:hover {
+  background-color: #fff;
+  color: #2575fc;
+}
+
+/* About Section */
+#about {
+  padding: 60px 20px;
+  background-color: #fff;
+  text-align: center;
+}
+
+/* Projects Section */
+#projects {
+  padding: 60px 20px;
+  background-color: #f0f0f0;
+  text-align: center;
+}
+
+.projects-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.project-card {
+  background-color: #fff;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Skills Section */
+#skills {
+  padding: 60px 20px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.skills-list {
+  list-style: none;
+  padding:0;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.skills-list li {
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: #fff;
+  font-weight: bold;
+}
+
+.skills-list li:nth-child(1) { background-color: #2575fc; }
+.skills-list li:nth-child(2) { background-color: #6a11cb; }
+.skills-list li:nth-child(3) { background-color: #ffd700; color: #1e1e2f; }
+
+/* Contact Section */
+#contact {
+  padding: 60px 20px;
+  background-color: #f0f0f0;
+  text-align: center;
+}
+
+#contact a {
+  color: #2575fc;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background-color: #1e1e2f;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
